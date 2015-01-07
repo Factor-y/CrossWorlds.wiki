@@ -26,12 +26,11 @@
 
 # Install CrossWorlds
 
-## CrossWorlds setup & validation
+## Setup & validation
 
-## CrossWorlds instance configuration - Developer Mode (using a Notes Client infrastructure)
+## Instance configuration - Developer Mode (using a Notes Client infrastructure)
 
-
-## CrossWorlds instance configuration - Adv Developer Mode/Production mode (using a Domino Server infrastructure)
+## Instance configuration - Advanced Developer/Production mode (using a Domino Server infrastructure)
 
 # Testing the web sample
 
