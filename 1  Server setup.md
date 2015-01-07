@@ -4,6 +4,7 @@
 1.1- IMPORTANT - In the first packaging I didn't remove the server status lock file. Please ensure to delete the "wlp\usr\servers\CrossWorlds\workarea" folder and have Liberty re-create it
 
 2- Open a command prompt
+
 3- cd to your domino binary directory:
 
 cd <your domino server directory>
@@ -23,7 +24,7 @@ set PATH=<your domino server directory>;%PATH%
 
 c:\cws\wlp\bin\server.bat run CrossWorlds
 
-# Teting the web sample
+# Testing the web sample
 
 At this point you can:
 
