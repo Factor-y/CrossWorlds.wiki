@@ -1,4 +1,4 @@
-* [[Introduction|introduction]]
+* [[Introduction|Home]]
 * Getting started
 * Using CrossWorlds
 * Download
